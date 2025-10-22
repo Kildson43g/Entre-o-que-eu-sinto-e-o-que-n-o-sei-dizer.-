@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nos meus dias mais quietos</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Georgia", serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(120deg, #ffb6b9, #ffd1a4, #e0c3fc); /* Pôr do sol */
+    color: #3b1f1f;
+  }
+
+  h3 {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #6b0f1a;
+    text-shadow: 0 0 10px #ffd1dc;
+    animation: fadeIn 2s ease forwards;
+  }
+
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #6b0f1a;
+    text-shadow: 0 0 10px #ffd1dc;
+    animation: fadeIn 2s ease forwards 0.5s;
+  }
+
+  .poema {
+    max-width: 700px;
+    font-size: 1.5em;
+    line-height: 2;
+    white-space: pre-line;
+    margin: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 25px;
+    backdrop-filter: blur(6px);
+    overflow-y: auto;
+    max-height: 60vh;
+    animation: fadeInUp 2s ease forwards 1s;
+  }
+
+  .assinatura {
+    margin-top: 30px;
+    font-style: italic;
+    color: #6b0f1a;
+    text-shadow: 0 0 8px #ffd1dc;
+    animation: fadeIn 2s ease forwards 3s;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Flores flutuantes */
+  .flower {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.9;
+    animation: floatFlower linear infinite;
+    z-index: 0;
+  }
+
+  @keyframes floatFlower {
+    0% { transform: translateY(100vh) translateX(0) rotate(0deg); }
+    50% { transform: translateY(50vh) translateX(30px) rotate(180deg); }
+    100% { transform: translateY(-50px) translateX(-20px) rotate(360deg); }
+  }
+
+  button {
+    background: #ffb6b9;
+    border: none;
+    color: #2b2b2b;
+    padding: 10px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 10px;
+    transition: all 0.3s;
+    z-index: 2;
+  }
+
+  button:hover {
+    background: #ffd1dc;
+    transform: scale(1.1);
+  }
+</style>
+</head>
+<body>
+
+<!-- Música suave de violão -->
+<audio autoplay loop>
+  <source src="https://www.bensound.com/bensound-music/bensound-acousticbreeze.mp3" type="audio/mpeg">
+</audio>
+
+<h3>Para Pyetra 💌</h3>
+<h1>Nos meus dias mais quietos</h1>
+
+<div class="poema" id="poema"></div>
+
+<button onclick="reiniciarTexto()">Ver de novo 💫</button>
+
+<div class="assinatura">— Zidane 🌙</div>
+
+<!-- Flores flutuantes -->
+<div class="flower" style="left:5%; background-image:url('https://i.postimg.cc/x8tY2t3H/tulip.png'); animation-duration:25s;"></div>
+<div class="flower" style="left:20%; background-image:url('https://i.postimg.cc/dt4nVHzV/lily.png'); animation-duration:28s;"></div>
+<div class="flower" style="left:35%; background-image:url('https://i.postimg.cc/x8tY2t3H/tulip.png'); animation-duration:30s;"></div>
+<div class="flower" style="left:50%; background-image:url('https://i.postimg.cc/dt4nVHzV/lily.png'); animation-duration:32s;"></div>
+<div class="flower" style="left:65%; background-image:url('https://i.postimg.cc/x8tY2t3H/tulip.png'); animation-duration:35s;"></div>
+<div class="flower" style="left:80%; background-image:url('https://i.postimg.cc/dt4nVHzV/lily.png'); animation-duration:27s;"></div>
+
+<script>
+const texto = `
+Tem dias em que o silêncio pesa, e tudo parece igual demais.
+Mas aí eu lembro de ti — do jeito leve que tu falas, do teu sorriso que acalma até o caos.
+É engraçado… nunca acreditei que alguém pudesse mudar o tom dos meus dias. Mas tu fez isso, sem perceber.
+
+Há algo na tua presença que me traz paz,
+uma calma que não vem do mundo lá fora,
+mas que surge dentro de mim, só de pensar em ti.
+E mesmo nos dias em que tudo parece distante,
+saber que tu existes já muda o jeito que o dia termina.
+
+Eu nunca tive uma cor favorita… até ver teus olhos.
+A partir daquele instante, se me perguntarem,
+digo: é a cor de quando tu me olhas.
+
+Talvez sejamos jovens demais para dizer “para sempre”…
+mas se você estiver pronto para ficar,
+passarei minha vida inteira amando você
+com todo meu coração, minha lealdade e cada pedaço de mim.
+
+Não sei se isso é amor, destino ou só o tempo brincando comigo.
+Mas sei que contigo, até o silêncio tem sentido.
+E se um dia eu te disser que gosto de ti,
+é porque já imaginei mil vezes como seria te perder…
+e percebi que não quero isso pra mim.
+
+E mesmo que tudo ao redor mude,
+mesmo que os dias se repitam ou que o mundo tente nos separar,
+meu sentimento por ti permanecerá firme,
+como se o próprio tempo tivesse se curvado a essa certeza:
+tu és a paz e o caos que escolhi querer sempre ao meu lado.
+`;
+
+const poema = document.getElementById("poema");
+let i = 0;
+
+function digitar() {
+  if (i < texto.length) {
+    poema.textContent += texto.charAt(i);
+    i++;
+    setTimeout(digitar, 45);
+  }
+}
+
+function reiniciarTexto() {
+  poema.textContent = "";
+  i = 0;
+  digitar();
+}
+
+digitar();
+</script>
+</body>
+</html>
